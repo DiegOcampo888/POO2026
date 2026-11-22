@@ -8,9 +8,9 @@ public class TestThermometer {
             boolean wasAccepted = digitalThermometer.setCurrentTemperature(temperatureAttempt);
 
             if (wasAccepted) {
-                System.out.println("Temperatura " + temperatureAttempt + "°C aceptada. Valor actual: " + digitalThermometer.getCurrentTemperature() + "°C");
+                System.out.println("Temperatura " + temperatureAttempt + "C aceptada. Valor actual: " + digitalThermometer.getCurrentTemperature() + "C");
             } else {
-                System.out.println("Temperatura " + temperatureAttempt + "°C rechazada (fuera de rango). Valor actual: " + digitalThermometer.getCurrentTemperature() + "°C");
+                System.out.println("Temperatura " + temperatureAttempt + "C rechazada (fuera de rango). Valor actual: " + digitalThermometer.getCurrentTemperature() + "C");
             }
         }
     }
